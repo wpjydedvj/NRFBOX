@@ -1,6 +1,6 @@
 <div align="center">
 
-![nRFBox فارسی](assets/banner-fa.svg)
+![nRFBox فارسی](assets/banner-neon.svg)
 
 # 📡 nRFBox فارسی
 
@@ -16,7 +16,7 @@
 
 ## ✨ قابلیت‌ها
 
-![قابلیت‌ها](assets/features-fa.svg)
+![قابلیت‌ها](assets/features-neon.svg)
 
 | قابلیت | توضیح |
 | --- | --- |
@@ -50,7 +50,7 @@
 
 ## 🔌 سیم‌کشی
 
-![سیم‌کشی و قطعات](assets/wiring-fa.svg)
+![سیم‌کشی و قطعات](assets/wiring-neon.svg)
 
 ### نمایشگر SH1106
 
