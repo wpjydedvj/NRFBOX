@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#ff2ea6"><animate attributeName="stop-color" values="#ff2ea6;#00e5ff;#39ff6a;#ff2ea6" dur="6s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#00e5ff"><animate attributeName="stop-color" values="#00e5ff;#39ff6a;#ff2ea6;#00e5ff" dur="6s" repeatCount="indefinite"/></stop>
+</linearGradient></defs>
+<rect width="1200" height="420" rx="36" fill="#070018"/>
+<rect x="14" y="14" width="1172" height="392" rx="30" fill="none" stroke="url(#g)" stroke-width="8"/>
+<circle cx="1050" cy="70" r="120" fill="#ff2ea6" opacity=".3"><animate attributeName="r" values="90;150;90" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="120" cy="360" r="140" fill="#00e5ff" opacity=".28"><animate attributeName="r" values="110;180;110" dur="5s" repeatCount="indefinite"/></circle>
+<text x="600" y="145" text-anchor="middle" font-size="92">📡<animate attributeName="y" values="145;125;145" dur="2.5s" repeatCount="indefinite"/></text>
+<text x="600" y="255" text-anchor="middle" font-family="Tahoma, Arial" font-size="64" font-weight="bold" fill="url(#g)">nRFBox فارسی</text>
+<text x="600" y="335" text-anchor="middle" font-family="Tahoma, Arial" font-size="37" fill="#ffffff">اسکن و تحلیل بی‌سیم<animate attributeName="opacity" values="1;.55;1" dur="3s" repeatCount="indefinite"/></text></svg>
