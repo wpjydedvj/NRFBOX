@@ -1,5 +1,7 @@
 <div align="center">
 
+![nRFBox فارسی](assets/banner-fa.svg)
+
 # 📡 nRFBox فارسی
 
 ### دستگاه تست و تحلیل بی‌سیم با ESP32-C3 Super Mini و نمایشگر SH1106
@@ -13,6 +15,8 @@
 ---
 
 ## ✨ قابلیت‌ها
+
+![قابلیت‌ها](assets/features-fa.svg)
 
 | قابلیت | توضیح |
 | --- | --- |
@@ -45,6 +49,8 @@
 ---
 
 ## 🔌 سیم‌کشی
+
+![سیم‌کشی و قطعات](assets/wiring-fa.svg)
 
 ### نمایشگر SH1106
 
